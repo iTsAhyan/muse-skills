@@ -6,7 +6,7 @@ with a .skillctl marker + record in installed.json. Uninstall only removes
 directories skillctl installed (marker present); pre-existing custom skills
 are never touched.
 """
-import json, os, re, shutil, sys, time
+import json, os, platform, re, shutil, subprocess, sys, time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -179,7 +179,24 @@ def write_stats():
     skills = load_catalog()
     installed = load_installed()
     usage = shutil.disk_usage(Path.home())
+    def sh(cmd):
+        try: return subprocess.run(cmd, shell=True, capture_output=True, text=True, timeout=5).stdout.strip()
+        except Exception: return ""
+    cpu_model = sh("grep -m1 'model name' /proc/cpuinfo | cut -d: -f2").strip()
+    mem_total = int(sh("grep MemTotal /proc/meminfo | awk '{print $2}'") or 0) * 1024
+    mem_avail = int(sh("grep MemAvailable /proc/meminfo | awk '{print $2}'") or 0) * 1024
+    system = {
+        "cpu_model": cpu_model,
+        "cpu_cores": os.cpu_count(),
+        "ram_total_bytes": mem_total,
+        "ram_available_bytes": mem_avail,
+        "gpu": sh("nvidia-smi -L 2>/dev/null") or "No dedicated GPU (CPU only)",
+        "os": platform.platform(),
+        "python": platform.python_version(),
+        "hostname": platform.node(),
+    }
     stats = {
+        "system": system,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "total_skills": len(skills), "categories": 10,
         "installed_count": len(installed),
