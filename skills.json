@@ -1,0 +1,4207 @@
+{
+ "title": "Muse AI — 300 Core Skills",
+ "total": 300,
+ "categories": 10,
+ "source": "List provided by Ahyan, 2026-12-25",
+ "skills": [
+  {
+   "id": "001-video-editing",
+   "number": 1,
+   "name": "Video Editing",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "002-video-cutting-and-trimming",
+   "number": 2,
+   "name": "Video Cutting & Trimming",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "cutting",
+    "editing",
+    "production",
+    "trimming",
+    "video"
+   ]
+  },
+  {
+   "id": "003-video-rendering",
+   "number": 3,
+   "name": "Video Rendering",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "rendering",
+    "video"
+   ]
+  },
+  {
+   "id": "004-video-encoding-and-decoding",
+   "number": 4,
+   "name": "Video Encoding & Decoding",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "decoding",
+    "editing",
+    "encoding",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "005-video-transcoding",
+   "number": 5,
+   "name": "Video Transcoding",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "transcoding",
+    "video"
+   ]
+  },
+  {
+   "id": "006-video-compression",
+   "number": 6,
+   "name": "Video Compression",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "compression",
+    "editing",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "007-video-stabilization",
+   "number": 7,
+   "name": "Video Stabilization",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "stabilization",
+    "video"
+   ]
+  },
+  {
+   "id": "008-video-enhancement",
+   "number": 8,
+   "name": "Video Enhancement",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "enhancement",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "009-video-upscaling",
+   "number": 9,
+   "name": "Video Upscaling",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "upscaling",
+    "video"
+   ]
+  },
+  {
+   "id": "010-video-color-correction",
+   "number": 10,
+   "name": "Video Color Correction",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "color",
+    "correction",
+    "editing",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "011-video-color-grading",
+   "number": 11,
+   "name": "Video Color Grading",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "color",
+    "editing",
+    "grading",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "012-visual-effects-vfx",
+   "number": 12,
+   "name": "Visual Effects (VFX)",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "effects",
+    "production",
+    "vfx",
+    "video",
+    "visual"
+   ]
+  },
+  {
+   "id": "013-motion-graphics",
+   "number": 13,
+   "name": "Motion Graphics",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "graphics",
+    "motion",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "014-motion-tracking",
+   "number": 14,
+   "name": "Motion Tracking",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "motion",
+    "production",
+    "tracking",
+    "video"
+   ]
+  },
+  {
+   "id": "015-keyframe-animation",
+   "number": 15,
+   "name": "Keyframe Animation",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "animation",
+    "editing",
+    "keyframe",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "016-video-compositing",
+   "number": 16,
+   "name": "Video Compositing",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "compositing",
+    "editing",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "017-green-screen-removal",
+   "number": 17,
+   "name": "Green Screen Removal",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "green",
+    "production",
+    "removal",
+    "screen",
+    "video"
+   ]
+  },
+  {
+   "id": "018-background-removal",
+   "number": 18,
+   "name": "Background Removal",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "background",
+    "editing",
+    "production",
+    "removal",
+    "video"
+   ]
+  },
+  {
+   "id": "019-auto-subtitles",
+   "number": 19,
+   "name": "Auto Subtitles",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "auto",
+    "editing",
+    "production",
+    "subtitles",
+    "video"
+   ]
+  },
+  {
+   "id": "020-subtitle-generation",
+   "number": 20,
+   "name": "Subtitle Generation",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "generation",
+    "production",
+    "subtitle",
+    "video"
+   ]
+  },
+  {
+   "id": "021-subtitle-translation",
+   "number": 21,
+   "name": "Subtitle Translation",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "subtitle",
+    "translation",
+    "video"
+   ]
+  },
+  {
+   "id": "022-audio-synchronization",
+   "number": 22,
+   "name": "Audio Synchronization",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "audio",
+    "editing",
+    "production",
+    "synchronization",
+    "video"
+   ]
+  },
+  {
+   "id": "023-noise-reduction",
+   "number": 23,
+   "name": "Noise Reduction",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "noise",
+    "production",
+    "reduction",
+    "video"
+   ]
+  },
+  {
+   "id": "024-scene-detection",
+   "number": 24,
+   "name": "Scene Detection",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "detection",
+    "editing",
+    "production",
+    "scene",
+    "video"
+   ]
+  },
+  {
+   "id": "025-transition-effects",
+   "number": 25,
+   "name": "Transition Effects",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "effects",
+    "production",
+    "transition",
+    "video"
+   ]
+  },
+  {
+   "id": "026-speed-ramping",
+   "number": 26,
+   "name": "Speed Ramping",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "production",
+    "ramping",
+    "speed",
+    "video"
+   ]
+  },
+  {
+   "id": "027-slow-motion",
+   "number": 27,
+   "name": "Slow Motion",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "motion",
+    "production",
+    "slow",
+    "video"
+   ]
+  },
+  {
+   "id": "028-text-animation",
+   "number": 28,
+   "name": "Text Animation",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "animation",
+    "editing",
+    "production",
+    "text",
+    "video"
+   ]
+  },
+  {
+   "id": "029-thumbnail-generation",
+   "number": 29,
+   "name": "Thumbnail Generation",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "editing",
+    "generation",
+    "production",
+    "thumbnail",
+    "video"
+   ]
+  },
+  {
+   "id": "030-automated-video-editing",
+   "number": 30,
+   "name": "Automated Video Editing",
+   "category_number": 1,
+   "category": "Video Editing & Production",
+   "keywords": [
+    "automated",
+    "editing",
+    "production",
+    "video"
+   ]
+  },
+  {
+   "id": "031-code-generation",
+   "number": 31,
+   "name": "Code Generation",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "development",
+    "generation",
+    "software"
+   ]
+  },
+  {
+   "id": "032-code-completion",
+   "number": 32,
+   "name": "Code Completion",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "completion",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "033-code-explanation",
+   "number": 33,
+   "name": "Code Explanation",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "development",
+    "explanation",
+    "software"
+   ]
+  },
+  {
+   "id": "034-code-review",
+   "number": 34,
+   "name": "Code Review",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "development",
+    "review",
+    "software"
+   ]
+  },
+  {
+   "id": "035-code-debugging",
+   "number": 35,
+   "name": "Code Debugging",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "debugging",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "036-bug-detection",
+   "number": 36,
+   "name": "Bug Detection",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "bug",
+    "coding",
+    "detection",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "037-bug-fixing",
+   "number": 37,
+   "name": "Bug Fixing",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "bug",
+    "coding",
+    "development",
+    "fixing",
+    "software"
+   ]
+  },
+  {
+   "id": "038-code-refactoring",
+   "number": 38,
+   "name": "Code Refactoring",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "development",
+    "refactoring",
+    "software"
+   ]
+  },
+  {
+   "id": "039-code-optimization",
+   "number": 39,
+   "name": "Code Optimization",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "code",
+    "coding",
+    "development",
+    "optimization",
+    "software"
+   ]
+  },
+  {
+   "id": "040-algorithm-design",
+   "number": 40,
+   "name": "Algorithm Design",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "algorithm",
+    "coding",
+    "design",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "041-data-structure-design",
+   "number": 41,
+   "name": "Data Structure Design",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "data",
+    "design",
+    "development",
+    "software",
+    "structure"
+   ]
+  },
+  {
+   "id": "042-programming-language-translation",
+   "number": 42,
+   "name": "Programming Language Translation",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "language",
+    "programming",
+    "software",
+    "translation"
+   ]
+  },
+  {
+   "id": "043-unit-testing",
+   "number": 43,
+   "name": "Unit Testing",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "software",
+    "testing",
+    "unit"
+   ]
+  },
+  {
+   "id": "044-integration-testing",
+   "number": 44,
+   "name": "Integration Testing",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "integration",
+    "software",
+    "testing"
+   ]
+  },
+  {
+   "id": "045-automated-testing",
+   "number": 45,
+   "name": "Automated Testing",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "automated",
+    "coding",
+    "development",
+    "software",
+    "testing"
+   ]
+  },
+  {
+   "id": "046-api-development",
+   "number": 46,
+   "name": "API Development",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "api",
+    "coding",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "047-api-integration",
+   "number": 47,
+   "name": "API Integration",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "api",
+    "coding",
+    "development",
+    "integration",
+    "software"
+   ]
+  },
+  {
+   "id": "048-backend-development",
+   "number": 48,
+   "name": "Backend Development",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "backend",
+    "coding",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "049-frontend-development",
+   "number": 49,
+   "name": "Frontend Development",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "frontend",
+    "software"
+   ]
+  },
+  {
+   "id": "050-full-stack-development",
+   "number": 50,
+   "name": "Full-Stack Development",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "full",
+    "software",
+    "stack"
+   ]
+  },
+  {
+   "id": "051-database-programming",
+   "number": 51,
+   "name": "Database Programming",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "database",
+    "development",
+    "programming",
+    "software"
+   ]
+  },
+  {
+   "id": "052-sql-development",
+   "number": 52,
+   "name": "SQL Development",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "software",
+    "sql"
+   ]
+  },
+  {
+   "id": "053-security-code-analysis",
+   "number": 53,
+   "name": "Security Code Analysis",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "analysis",
+    "code",
+    "coding",
+    "development",
+    "security",
+    "software"
+   ]
+  },
+  {
+   "id": "054-git-integration",
+   "number": 54,
+   "name": "Git Integration",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "git",
+    "integration",
+    "software"
+   ]
+  },
+  {
+   "id": "055-ci-cd-pipeline-development",
+   "number": 55,
+   "name": "CI/CD Pipeline Development",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "cd",
+    "ci",
+    "coding",
+    "development",
+    "pipeline",
+    "software"
+   ]
+  },
+  {
+   "id": "056-build-automation",
+   "number": 56,
+   "name": "Build Automation",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "automation",
+    "build",
+    "coding",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "057-deployment-automation",
+   "number": 57,
+   "name": "Deployment Automation",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "automation",
+    "coding",
+    "deployment",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "058-documentation-generation",
+   "number": 58,
+   "name": "Documentation Generation",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "development",
+    "documentation",
+    "generation",
+    "software"
+   ]
+  },
+  {
+   "id": "059-dependency-management",
+   "number": 59,
+   "name": "Dependency Management",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "coding",
+    "dependency",
+    "development",
+    "management",
+    "software"
+   ]
+  },
+  {
+   "id": "060-software-architecture",
+   "number": 60,
+   "name": "Software Architecture",
+   "category_number": 2,
+   "category": "Coding & Software Development",
+   "keywords": [
+    "architecture",
+    "coding",
+    "development",
+    "software"
+   ]
+  },
+  {
+   "id": "061-website-development",
+   "number": 61,
+   "name": "Website Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "web",
+    "website"
+   ]
+  },
+  {
+   "id": "062-web-application-development",
+   "number": 62,
+   "name": "Web Application Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "application",
+    "development",
+    "web"
+   ]
+  },
+  {
+   "id": "063-frontend-development",
+   "number": 63,
+   "name": "Frontend Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "frontend",
+    "web"
+   ]
+  },
+  {
+   "id": "064-backend-development",
+   "number": 64,
+   "name": "Backend Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "backend",
+    "development",
+    "web"
+   ]
+  },
+  {
+   "id": "065-full-stack-development",
+   "number": 65,
+   "name": "Full-Stack Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "full",
+    "stack",
+    "web"
+   ]
+  },
+  {
+   "id": "066-responsive-web-design",
+   "number": 66,
+   "name": "Responsive Web Design",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "design",
+    "development",
+    "responsive",
+    "web"
+   ]
+  },
+  {
+   "id": "067-ui-design",
+   "number": 67,
+   "name": "UI Design",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "design",
+    "development",
+    "ui",
+    "web"
+   ]
+  },
+  {
+   "id": "068-ux-design",
+   "number": 68,
+   "name": "UX Design",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "design",
+    "development",
+    "ux",
+    "web"
+   ]
+  },
+  {
+   "id": "069-landing-page-development",
+   "number": 69,
+   "name": "Landing Page Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "landing",
+    "page",
+    "web"
+   ]
+  },
+  {
+   "id": "070-e-commerce-development",
+   "number": 70,
+   "name": "E-commerce Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "commerce",
+    "development",
+    "e",
+    "web"
+   ]
+  },
+  {
+   "id": "071-dashboard-development",
+   "number": 71,
+   "name": "Dashboard Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "dashboard",
+    "development",
+    "web"
+   ]
+  },
+  {
+   "id": "072-admin-panel-development",
+   "number": 72,
+   "name": "Admin Panel Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "admin",
+    "app",
+    "development",
+    "panel",
+    "web"
+   ]
+  },
+  {
+   "id": "073-rest-api-development",
+   "number": 73,
+   "name": "REST API Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "api",
+    "app",
+    "development",
+    "rest",
+    "web"
+   ]
+  },
+  {
+   "id": "074-graphql-api-development",
+   "number": 74,
+   "name": "GraphQL API Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "api",
+    "app",
+    "development",
+    "graphql",
+    "web"
+   ]
+  },
+  {
+   "id": "075-websocket-integration",
+   "number": 75,
+   "name": "WebSocket Integration",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "integration",
+    "web",
+    "websocket"
+   ]
+  },
+  {
+   "id": "076-database-integration",
+   "number": 76,
+   "name": "Database Integration",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "database",
+    "development",
+    "integration",
+    "web"
+   ]
+  },
+  {
+   "id": "077-authentication-system",
+   "number": 77,
+   "name": "Authentication System",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "authentication",
+    "development",
+    "system",
+    "web"
+   ]
+  },
+  {
+   "id": "078-payment-gateway-integration",
+   "number": 78,
+   "name": "Payment Gateway Integration",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "gateway",
+    "integration",
+    "payment",
+    "web"
+   ]
+  },
+  {
+   "id": "079-android-app-development",
+   "number": 79,
+   "name": "Android App Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "android",
+    "app",
+    "development",
+    "web"
+   ]
+  },
+  {
+   "id": "080-ios-app-development",
+   "number": 80,
+   "name": "iOS App Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "ios",
+    "web"
+   ]
+  },
+  {
+   "id": "081-cross-platform-app-development",
+   "number": 81,
+   "name": "Cross-Platform App Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "cross",
+    "development",
+    "platform",
+    "web"
+   ]
+  },
+  {
+   "id": "082-flutter-development",
+   "number": 82,
+   "name": "Flutter Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "flutter",
+    "web"
+   ]
+  },
+  {
+   "id": "083-react-native-development",
+   "number": 83,
+   "name": "React Native Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "native",
+    "react",
+    "web"
+   ]
+  },
+  {
+   "id": "084-progressive-web-app-development",
+   "number": 84,
+   "name": "Progressive Web App Development",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "progressive",
+    "web"
+   ]
+  },
+  {
+   "id": "085-firebase-integration",
+   "number": 85,
+   "name": "Firebase Integration",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "firebase",
+    "integration",
+    "web"
+   ]
+  },
+  {
+   "id": "086-supabase-integration",
+   "number": 86,
+   "name": "Supabase Integration",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "integration",
+    "supabase",
+    "web"
+   ]
+  },
+  {
+   "id": "087-third-party-api-integration",
+   "number": 87,
+   "name": "Third-Party API Integration",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "api",
+    "app",
+    "development",
+    "integration",
+    "party",
+    "third",
+    "web"
+   ]
+  },
+  {
+   "id": "088-app-testing",
+   "number": 88,
+   "name": "App Testing",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "testing",
+    "web"
+   ]
+  },
+  {
+   "id": "089-app-security",
+   "number": 89,
+   "name": "App Security",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "security",
+    "web"
+   ]
+  },
+  {
+   "id": "090-website-performance-optimization",
+   "number": 90,
+   "name": "Website Performance Optimization",
+   "category_number": 3,
+   "category": "Web & App Development",
+   "keywords": [
+    "app",
+    "development",
+    "optimization",
+    "performance",
+    "web",
+    "website"
+   ]
+  },
+  {
+   "id": "091-article-writing",
+   "number": 91,
+   "name": "Article Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "article",
+    "content",
+    "creation",
+    "writing"
+   ]
+  },
+  {
+   "id": "092-blog-writing",
+   "number": 92,
+   "name": "Blog Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "blog",
+    "content",
+    "creation",
+    "writing"
+   ]
+  },
+  {
+   "id": "093-creative-writing",
+   "number": 93,
+   "name": "Creative Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "creative",
+    "writing"
+   ]
+  },
+  {
+   "id": "094-technical-writing",
+   "number": 94,
+   "name": "Technical Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "technical",
+    "writing"
+   ]
+  },
+  {
+   "id": "095-seo-writing",
+   "number": 95,
+   "name": "SEO Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "seo",
+    "writing"
+   ]
+  },
+  {
+   "id": "096-copywriting",
+   "number": 96,
+   "name": "Copywriting",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "copywriting",
+    "creation",
+    "writing"
+   ]
+  },
+  {
+   "id": "097-ad-copywriting",
+   "number": 97,
+   "name": "Ad Copywriting",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "ad",
+    "content",
+    "copywriting",
+    "creation",
+    "writing"
+   ]
+  },
+  {
+   "id": "098-product-description-writing",
+   "number": 98,
+   "name": "Product Description Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "description",
+    "product",
+    "writing"
+   ]
+  },
+  {
+   "id": "099-email-writing",
+   "number": 99,
+   "name": "Email Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "email",
+    "writing"
+   ]
+  },
+  {
+   "id": "100-social-media-writing",
+   "number": 100,
+   "name": "Social Media Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "media",
+    "social",
+    "writing"
+   ]
+  },
+  {
+   "id": "101-video-script-writing",
+   "number": 101,
+   "name": "Video Script Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "script",
+    "video",
+    "writing"
+   ]
+  },
+  {
+   "id": "102-story-writing",
+   "number": 102,
+   "name": "Story Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "story",
+    "writing"
+   ]
+  },
+  {
+   "id": "103-dialogue-writing",
+   "number": 103,
+   "name": "Dialogue Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "dialogue",
+    "writing"
+   ]
+  },
+  {
+   "id": "104-speech-writing",
+   "number": 104,
+   "name": "Speech Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "speech",
+    "writing"
+   ]
+  },
+  {
+   "id": "105-report-writing",
+   "number": 105,
+   "name": "Report Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "report",
+    "writing"
+   ]
+  },
+  {
+   "id": "106-documentation-writing",
+   "number": 106,
+   "name": "Documentation Writing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "documentation",
+    "writing"
+   ]
+  },
+  {
+   "id": "107-summarization",
+   "number": 107,
+   "name": "Summarization",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "summarization",
+    "writing"
+   ]
+  },
+  {
+   "id": "108-text-rewriting",
+   "number": 108,
+   "name": "Text Rewriting",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "rewriting",
+    "text",
+    "writing"
+   ]
+  },
+  {
+   "id": "109-text-paraphrasing",
+   "number": 109,
+   "name": "Text Paraphrasing",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "paraphrasing",
+    "text",
+    "writing"
+   ]
+  },
+  {
+   "id": "110-grammar-correction",
+   "number": 110,
+   "name": "Grammar Correction",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "correction",
+    "creation",
+    "grammar",
+    "writing"
+   ]
+  },
+  {
+   "id": "111-proofreading",
+   "number": 111,
+   "name": "Proofreading",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "proofreading",
+    "writing"
+   ]
+  },
+  {
+   "id": "112-language-translation",
+   "number": 112,
+   "name": "Language Translation",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "language",
+    "translation",
+    "writing"
+   ]
+  },
+  {
+   "id": "113-localization",
+   "number": 113,
+   "name": "Localization",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "localization",
+    "writing"
+   ]
+  },
+  {
+   "id": "114-transcription",
+   "number": 114,
+   "name": "Transcription",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "transcription",
+    "writing"
+   ]
+  },
+  {
+   "id": "115-content-planning",
+   "number": 115,
+   "name": "Content Planning",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "planning",
+    "writing"
+   ]
+  },
+  {
+   "id": "116-headline-generation",
+   "number": 116,
+   "name": "Headline Generation",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "generation",
+    "headline",
+    "writing"
+   ]
+  },
+  {
+   "id": "117-storytelling",
+   "number": 117,
+   "name": "Storytelling",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "storytelling",
+    "writing"
+   ]
+  },
+  {
+   "id": "118-brand-voice-development",
+   "number": 118,
+   "name": "Brand Voice Development",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "brand",
+    "content",
+    "creation",
+    "development",
+    "voice",
+    "writing"
+   ]
+  },
+  {
+   "id": "119-fact-checking",
+   "number": 119,
+   "name": "Fact Checking",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "checking",
+    "content",
+    "creation",
+    "fact",
+    "writing"
+   ]
+  },
+  {
+   "id": "120-prompt-optimization",
+   "number": 120,
+   "name": "Prompt Optimization",
+   "category_number": 4,
+   "category": "Writing & Content Creation",
+   "keywords": [
+    "content",
+    "creation",
+    "optimization",
+    "prompt",
+    "writing"
+   ]
+  },
+  {
+   "id": "121-logical-reasoning",
+   "number": 121,
+   "name": "Logical Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "logical",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "122-critical-thinking",
+   "number": 122,
+   "name": "Critical Thinking",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "critical",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "123-analytical-thinking",
+   "number": 123,
+   "name": "Analytical Thinking",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "analytical",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "124-mathematical-reasoning",
+   "number": 124,
+   "name": "Mathematical Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "mathematical",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "125-scientific-reasoning",
+   "number": 125,
+   "name": "Scientific Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "problem",
+    "reasoning",
+    "scientific",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "126-deductive-reasoning",
+   "number": 126,
+   "name": "Deductive Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "deductive",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "127-inductive-reasoning",
+   "number": 127,
+   "name": "Inductive Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "inductive",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "128-causal-reasoning",
+   "number": 128,
+   "name": "Causal Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "causal",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "129-multi-step-reasoning",
+   "number": 129,
+   "name": "Multi-Step Reasoning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "multi",
+    "problem",
+    "reasoning",
+    "solving",
+    "step",
+    "thinking"
+   ]
+  },
+  {
+   "id": "130-decision-making",
+   "number": 130,
+   "name": "Decision Making",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "decision",
+    "making",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "131-strategic-thinking",
+   "number": 131,
+   "name": "Strategic Thinking",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "problem",
+    "reasoning",
+    "solving",
+    "strategic",
+    "thinking"
+   ]
+  },
+  {
+   "id": "132-creative-thinking",
+   "number": 132,
+   "name": "Creative Thinking",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "creative",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "133-systems-thinking",
+   "number": 133,
+   "name": "Systems Thinking",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "problem",
+    "reasoning",
+    "solving",
+    "systems",
+    "thinking"
+   ]
+  },
+  {
+   "id": "134-first-principles-thinking",
+   "number": 134,
+   "name": "First-Principles Thinking",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "first",
+    "principles",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "135-pattern-recognition",
+   "number": 135,
+   "name": "Pattern Recognition",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "pattern",
+    "problem",
+    "reasoning",
+    "recognition",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "136-root-cause-analysis",
+   "number": 136,
+   "name": "Root Cause Analysis",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "analysis",
+    "cause",
+    "problem",
+    "reasoning",
+    "root",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "137-complex-problem-solving",
+   "number": 137,
+   "name": "Complex Problem Solving",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "complex",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "138-task-planning",
+   "number": 138,
+   "name": "Task Planning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "planning",
+    "problem",
+    "reasoning",
+    "solving",
+    "task",
+    "thinking"
+   ]
+  },
+  {
+   "id": "139-project-planning",
+   "number": 139,
+   "name": "Project Planning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "planning",
+    "problem",
+    "project",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "140-risk-assessment",
+   "number": 140,
+   "name": "Risk Assessment",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "assessment",
+    "problem",
+    "reasoning",
+    "risk",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "141-scenario-analysis",
+   "number": 141,
+   "name": "Scenario Analysis",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "analysis",
+    "problem",
+    "reasoning",
+    "scenario",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "142-cost-benefit-analysis",
+   "number": 142,
+   "name": "Cost-Benefit Analysis",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "analysis",
+    "benefit",
+    "cost",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "143-prioritization",
+   "number": 143,
+   "name": "Prioritization",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "prioritization",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "144-forecasting",
+   "number": 144,
+   "name": "Forecasting",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "forecasting",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "145-evidence-evaluation",
+   "number": 145,
+   "name": "Evidence Evaluation",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "evaluation",
+    "evidence",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "146-argument-analysis",
+   "number": 146,
+   "name": "Argument Analysis",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "analysis",
+    "argument",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "147-contradiction-detection",
+   "number": 147,
+   "name": "Contradiction Detection",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "contradiction",
+    "detection",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "148-answer-verification",
+   "number": 148,
+   "name": "Answer Verification",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "answer",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking",
+    "verification"
+   ]
+  },
+  {
+   "id": "149-knowledge-synthesis",
+   "number": 149,
+   "name": "Knowledge Synthesis",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "knowledge",
+    "problem",
+    "reasoning",
+    "solving",
+    "synthesis",
+    "thinking"
+   ]
+  },
+  {
+   "id": "150-adaptive-planning",
+   "number": 150,
+   "name": "Adaptive Planning",
+   "category_number": 5,
+   "category": "Thinking, Reasoning & Problem Solving",
+   "keywords": [
+    "adaptive",
+    "planning",
+    "problem",
+    "reasoning",
+    "solving",
+    "thinking"
+   ]
+  },
+  {
+   "id": "151-image-generation",
+   "number": 151,
+   "name": "Image Generation",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "generation",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "152-image-editing",
+   "number": 152,
+   "name": "Image Editing",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "editing",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "153-image-enhancement",
+   "number": 153,
+   "name": "Image Enhancement",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "enhancement",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "154-image-upscaling",
+   "number": 154,
+   "name": "Image Upscaling",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "upscaling"
+   ]
+  },
+  {
+   "id": "155-image-restoration",
+   "number": 155,
+   "name": "Image Restoration",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "restoration"
+   ]
+  },
+  {
+   "id": "156-image-inpainting",
+   "number": 156,
+   "name": "Image Inpainting",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "inpainting"
+   ]
+  },
+  {
+   "id": "157-image-outpainting",
+   "number": 157,
+   "name": "Image Outpainting",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "outpainting"
+   ]
+  },
+  {
+   "id": "158-background-removal",
+   "number": 158,
+   "name": "Background Removal",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "background",
+    "design",
+    "graphic",
+    "image",
+    "removal"
+   ]
+  },
+  {
+   "id": "159-object-removal",
+   "number": 159,
+   "name": "Object Removal",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "object",
+    "removal"
+   ]
+  },
+  {
+   "id": "160-object-replacement",
+   "number": 160,
+   "name": "Object Replacement",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "object",
+    "replacement"
+   ]
+  },
+  {
+   "id": "161-image-recognition",
+   "number": 161,
+   "name": "Image Recognition",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "recognition"
+   ]
+  },
+  {
+   "id": "162-image-captioning",
+   "number": 162,
+   "name": "Image Captioning",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "captioning",
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "163-ocr",
+   "number": 163,
+   "name": "OCR",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "ocr"
+   ]
+  },
+  {
+   "id": "164-photo-retouching",
+   "number": 164,
+   "name": "Photo Retouching",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "photo",
+    "retouching"
+   ]
+  },
+  {
+   "id": "165-portrait-editing",
+   "number": 165,
+   "name": "Portrait Editing",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "editing",
+    "graphic",
+    "image",
+    "portrait"
+   ]
+  },
+  {
+   "id": "166-product-photo-editing",
+   "number": 166,
+   "name": "Product Photo Editing",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "editing",
+    "graphic",
+    "image",
+    "photo",
+    "product"
+   ]
+  },
+  {
+   "id": "167-image-compositing",
+   "number": 167,
+   "name": "Image Compositing",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "compositing",
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "168-color-correction",
+   "number": 168,
+   "name": "Color Correction",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "color",
+    "correction",
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "169-image-denoising",
+   "number": 169,
+   "name": "Image Denoising",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "denoising",
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "170-logo-design",
+   "number": 170,
+   "name": "Logo Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "logo"
+   ]
+  },
+  {
+   "id": "171-brand-identity-design",
+   "number": 171,
+   "name": "Brand Identity Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "brand",
+    "design",
+    "graphic",
+    "identity",
+    "image"
+   ]
+  },
+  {
+   "id": "172-graphic-design",
+   "number": 172,
+   "name": "Graphic Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "173-poster-design",
+   "number": 173,
+   "name": "Poster Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "poster"
+   ]
+  },
+  {
+   "id": "174-banner-design",
+   "number": 174,
+   "name": "Banner Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "banner",
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "175-thumbnail-design",
+   "number": 175,
+   "name": "Thumbnail Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "thumbnail"
+   ]
+  },
+  {
+   "id": "176-infographic-design",
+   "number": 176,
+   "name": "Infographic Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "infographic"
+   ]
+  },
+  {
+   "id": "177-ui-design",
+   "number": 177,
+   "name": "UI Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "image",
+    "ui"
+   ]
+  },
+  {
+   "id": "178-icon-design",
+   "number": 178,
+   "name": "Icon Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "icon",
+    "image"
+   ]
+  },
+  {
+   "id": "179-illustration",
+   "number": 179,
+   "name": "Illustration",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "design",
+    "graphic",
+    "illustration",
+    "image"
+   ]
+  },
+  {
+   "id": "180-advertisement-design",
+   "number": 180,
+   "name": "Advertisement Design",
+   "category_number": 6,
+   "category": "Image & Graphic Design",
+   "keywords": [
+    "advertisement",
+    "design",
+    "graphic",
+    "image"
+   ]
+  },
+  {
+   "id": "181-audio-editing",
+   "number": 181,
+   "name": "Audio Editing",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "editing",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "182-audio-mixing",
+   "number": 182,
+   "name": "Audio Mixing",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "mixing",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "183-audio-mastering",
+   "number": 183,
+   "name": "Audio Mastering",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "mastering",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "184-audio-enhancement",
+   "number": 184,
+   "name": "Audio Enhancement",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "enhancement",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "185-audio-noise-reduction",
+   "number": 185,
+   "name": "Audio Noise Reduction",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "noise",
+    "production",
+    "reduction",
+    "voice"
+   ]
+  },
+  {
+   "id": "186-audio-separation",
+   "number": 186,
+   "name": "Audio Separation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "separation",
+    "voice"
+   ]
+  },
+  {
+   "id": "187-vocal-isolation",
+   "number": 187,
+   "name": "Vocal Isolation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "isolation",
+    "music",
+    "production",
+    "vocal",
+    "voice"
+   ]
+  },
+  {
+   "id": "188-audio-compression",
+   "number": 188,
+   "name": "Audio Compression",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "compression",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "189-speech-recognition",
+   "number": 189,
+   "name": "Speech Recognition",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "recognition",
+    "speech",
+    "voice"
+   ]
+  },
+  {
+   "id": "190-speech-to-text",
+   "number": 190,
+   "name": "Speech-to-Text",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "speech",
+    "text",
+    "to",
+    "voice"
+   ]
+  },
+  {
+   "id": "191-text-to-speech",
+   "number": 191,
+   "name": "Text-to-Speech",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "speech",
+    "text",
+    "to",
+    "voice"
+   ]
+  },
+  {
+   "id": "192-voice-generation",
+   "number": 192,
+   "name": "Voice Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "generation",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "193-voice-activity-detection",
+   "number": 193,
+   "name": "Voice Activity Detection",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "activity",
+    "audio",
+    "detection",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "194-speaker-diarization",
+   "number": 194,
+   "name": "Speaker Diarization",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "diarization",
+    "music",
+    "production",
+    "speaker",
+    "voice"
+   ]
+  },
+  {
+   "id": "195-audio-transcription",
+   "number": 195,
+   "name": "Audio Transcription",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "transcription",
+    "voice"
+   ]
+  },
+  {
+   "id": "196-audio-translation",
+   "number": 196,
+   "name": "Audio Translation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "translation",
+    "voice"
+   ]
+  },
+  {
+   "id": "197-voice-enhancement",
+   "number": 197,
+   "name": "Voice Enhancement",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "enhancement",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "198-voiceover-generation",
+   "number": 198,
+   "name": "Voiceover Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "generation",
+    "music",
+    "production",
+    "voice",
+    "voiceover"
+   ]
+  },
+  {
+   "id": "199-podcast-production",
+   "number": 199,
+   "name": "Podcast Production",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "podcast",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "200-music-generation",
+   "number": 200,
+   "name": "Music Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "generation",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "201-music-composition",
+   "number": 201,
+   "name": "Music Composition",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "composition",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "202-music-arrangement",
+   "number": 202,
+   "name": "Music Arrangement",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "arrangement",
+    "audio",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "203-melody-generation",
+   "number": 203,
+   "name": "Melody Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "generation",
+    "melody",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "204-beat-generation",
+   "number": 204,
+   "name": "Beat Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "beat",
+    "generation",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "205-sound-design",
+   "number": 205,
+   "name": "Sound Design",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "design",
+    "music",
+    "production",
+    "sound",
+    "voice"
+   ]
+  },
+  {
+   "id": "206-sound-effects-generation",
+   "number": 206,
+   "name": "Sound Effects Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "effects",
+    "generation",
+    "music",
+    "production",
+    "sound",
+    "voice"
+   ]
+  },
+  {
+   "id": "207-background-music-generation",
+   "number": 207,
+   "name": "Background Music Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "background",
+    "generation",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "208-music-transcription",
+   "number": 208,
+   "name": "Music Transcription",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "music",
+    "production",
+    "transcription",
+    "voice"
+   ]
+  },
+  {
+   "id": "209-midi-generation",
+   "number": 209,
+   "name": "MIDI Generation",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "audio",
+    "generation",
+    "midi",
+    "music",
+    "production",
+    "voice"
+   ]
+  },
+  {
+   "id": "210-audio-quality-analysis",
+   "number": 210,
+   "name": "Audio Quality Analysis",
+   "category_number": 7,
+   "category": "Audio, Music & Voice Production",
+   "keywords": [
+    "analysis",
+    "audio",
+    "music",
+    "production",
+    "quality",
+    "voice"
+   ]
+  },
+  {
+   "id": "211-web-research",
+   "number": 211,
+   "name": "Web Research",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "web"
+   ]
+  },
+  {
+   "id": "212-deep-research",
+   "number": 212,
+   "name": "Deep Research",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "deep",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "213-academic-research",
+   "number": 213,
+   "name": "Academic Research",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "academic",
+    "analysis",
+    "data",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "214-market-research",
+   "number": 214,
+   "name": "Market Research",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "market",
+    "research"
+   ]
+  },
+  {
+   "id": "215-competitor-research",
+   "number": 215,
+   "name": "Competitor Research",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "competitor",
+    "data",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "216-information-retrieval",
+   "number": 216,
+   "name": "Information Retrieval",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "information",
+    "knowledge",
+    "research",
+    "retrieval"
+   ]
+  },
+  {
+   "id": "217-knowledge-retrieval",
+   "number": 217,
+   "name": "Knowledge Retrieval",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "retrieval"
+   ]
+  },
+  {
+   "id": "218-knowledge-graph-creation",
+   "number": 218,
+   "name": "Knowledge Graph Creation",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "creation",
+    "data",
+    "graph",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "219-semantic-search",
+   "number": 219,
+   "name": "Semantic Search",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "search",
+    "semantic"
+   ]
+  },
+  {
+   "id": "220-vector-search",
+   "number": 220,
+   "name": "Vector Search",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "search",
+    "vector"
+   ]
+  },
+  {
+   "id": "221-document-search",
+   "number": 221,
+   "name": "Document Search",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "document",
+    "knowledge",
+    "research",
+    "search"
+   ]
+  },
+  {
+   "id": "222-source-verification",
+   "number": 222,
+   "name": "Source Verification",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "source",
+    "verification"
+   ]
+  },
+  {
+   "id": "223-fact-checking",
+   "number": 223,
+   "name": "Fact Checking",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "checking",
+    "data",
+    "fact",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "224-data-collection",
+   "number": 224,
+   "name": "Data Collection",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "collection",
+    "data",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "225-data-extraction",
+   "number": 225,
+   "name": "Data Extraction",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "extraction",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "226-data-cleaning",
+   "number": 226,
+   "name": "Data Cleaning",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "cleaning",
+    "data",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "227-data-processing",
+   "number": 227,
+   "name": "Data Processing",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "processing",
+    "research"
+   ]
+  },
+  {
+   "id": "228-data-transformation",
+   "number": 228,
+   "name": "Data Transformation",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "transformation"
+   ]
+  },
+  {
+   "id": "229-data-validation",
+   "number": 229,
+   "name": "Data Validation",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "validation"
+   ]
+  },
+  {
+   "id": "230-data-integration",
+   "number": 230,
+   "name": "Data Integration",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "integration",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "231-data-analysis",
+   "number": 231,
+   "name": "Data Analysis",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "232-statistical-analysis",
+   "number": 232,
+   "name": "Statistical Analysis",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "statistical"
+   ]
+  },
+  {
+   "id": "233-predictive-analytics",
+   "number": 233,
+   "name": "Predictive Analytics",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "analytics",
+    "data",
+    "knowledge",
+    "predictive",
+    "research"
+   ]
+  },
+  {
+   "id": "234-trend-analysis",
+   "number": 234,
+   "name": "Trend Analysis",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "trend"
+   ]
+  },
+  {
+   "id": "235-sentiment-analysis",
+   "number": 235,
+   "name": "Sentiment Analysis",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "sentiment"
+   ]
+  },
+  {
+   "id": "236-data-visualization",
+   "number": 236,
+   "name": "Data Visualization",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "research",
+    "visualization"
+   ]
+  },
+  {
+   "id": "237-chart-generation",
+   "number": 237,
+   "name": "Chart Generation",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "chart",
+    "data",
+    "generation",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "238-report-generation",
+   "number": 238,
+   "name": "Report Generation",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "generation",
+    "knowledge",
+    "report",
+    "research"
+   ]
+  },
+  {
+   "id": "239-pdf-analysis",
+   "number": 239,
+   "name": "PDF Analysis",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "data",
+    "knowledge",
+    "pdf",
+    "research"
+   ]
+  },
+  {
+   "id": "240-anomaly-detection",
+   "number": 240,
+   "name": "Anomaly Detection",
+   "category_number": 8,
+   "category": "Research, Knowledge & Data Analysis",
+   "keywords": [
+    "analysis",
+    "anomaly",
+    "data",
+    "detection",
+    "knowledge",
+    "research"
+   ]
+  },
+  {
+   "id": "241-ai-agent-development",
+   "number": 241,
+   "name": "AI Agent Development",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "development"
+   ]
+  },
+  {
+   "id": "242-autonomous-agent-development",
+   "number": 242,
+   "name": "Autonomous Agent Development",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "autonomous",
+    "development"
+   ]
+  },
+  {
+   "id": "243-multi-agent-systems",
+   "number": 243,
+   "name": "Multi-Agent Systems",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "multi",
+    "systems"
+   ]
+  },
+  {
+   "id": "244-agent-orchestration",
+   "number": 244,
+   "name": "Agent Orchestration",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "orchestration"
+   ]
+  },
+  {
+   "id": "245-agent-collaboration",
+   "number": 245,
+   "name": "Agent Collaboration",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "collaboration"
+   ]
+  },
+  {
+   "id": "246-agent-communication",
+   "number": 246,
+   "name": "Agent Communication",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "communication"
+   ]
+  },
+  {
+   "id": "247-agent-planning",
+   "number": 247,
+   "name": "Agent Planning",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "planning"
+   ]
+  },
+  {
+   "id": "248-agent-memory-management",
+   "number": 248,
+   "name": "Agent Memory Management",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "management",
+    "memory"
+   ]
+  },
+  {
+   "id": "249-agent-reasoning",
+   "number": 249,
+   "name": "Agent Reasoning",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "reasoning"
+   ]
+  },
+  {
+   "id": "250-agent-tool-calling",
+   "number": 250,
+   "name": "Agent Tool Calling",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "calling",
+    "tool"
+   ]
+  },
+  {
+   "id": "251-agent-workflow-management",
+   "number": 251,
+   "name": "Agent Workflow Management",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "management",
+    "workflow"
+   ]
+  },
+  {
+   "id": "252-agent-task-execution",
+   "number": 252,
+   "name": "Agent Task Execution",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "execution",
+    "task"
+   ]
+  },
+  {
+   "id": "253-agent-monitoring",
+   "number": 253,
+   "name": "Agent Monitoring",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "monitoring"
+   ]
+  },
+  {
+   "id": "254-agent-evaluation",
+   "number": 254,
+   "name": "Agent Evaluation",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "evaluation"
+   ]
+  },
+  {
+   "id": "255-agent-debugging",
+   "number": 255,
+   "name": "Agent Debugging",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "debugging"
+   ]
+  },
+  {
+   "id": "256-agent-routing",
+   "number": 256,
+   "name": "Agent Routing",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "routing"
+   ]
+  },
+  {
+   "id": "257-agent-delegation",
+   "number": 257,
+   "name": "Agent Delegation",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agent",
+    "agents",
+    "ai",
+    "automation",
+    "delegation"
+   ]
+  },
+  {
+   "id": "258-context-management",
+   "number": 258,
+   "name": "Context Management",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "context",
+    "management"
+   ]
+  },
+  {
+   "id": "259-state-management",
+   "number": 259,
+   "name": "State Management",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "management",
+    "state"
+   ]
+  },
+  {
+   "id": "260-skill-discovery",
+   "number": 260,
+   "name": "Skill Discovery",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "discovery",
+    "skill"
+   ]
+  },
+  {
+   "id": "261-skill-registry-management",
+   "number": 261,
+   "name": "Skill Registry Management",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "management",
+    "registry",
+    "skill"
+   ]
+  },
+  {
+   "id": "262-skill-installation",
+   "number": 262,
+   "name": "Skill Installation",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "installation",
+    "skill"
+   ]
+  },
+  {
+   "id": "263-skill-dependency-resolution",
+   "number": 263,
+   "name": "Skill Dependency Resolution",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "dependency",
+    "resolution",
+    "skill"
+   ]
+  },
+  {
+   "id": "264-skill-compatibility-checking",
+   "number": 264,
+   "name": "Skill Compatibility Checking",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "checking",
+    "compatibility",
+    "skill"
+   ]
+  },
+  {
+   "id": "265-skill-testing",
+   "number": 265,
+   "name": "Skill Testing",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "skill",
+    "testing"
+   ]
+  },
+  {
+   "id": "266-tool-discovery",
+   "number": 266,
+   "name": "Tool Discovery",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "discovery",
+    "tool"
+   ]
+  },
+  {
+   "id": "267-tool-integration",
+   "number": 267,
+   "name": "Tool Integration",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "integration",
+    "tool"
+   ]
+  },
+  {
+   "id": "268-workflow-automation",
+   "number": 268,
+   "name": "Workflow Automation",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "workflow"
+   ]
+  },
+  {
+   "id": "269-browser-automation",
+   "number": 269,
+   "name": "Browser Automation",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "browser"
+   ]
+  },
+  {
+   "id": "270-task-queue-management",
+   "number": 270,
+   "name": "Task Queue Management",
+   "category_number": 9,
+   "category": "AI Agents & Automation",
+   "keywords": [
+    "agents",
+    "ai",
+    "automation",
+    "management",
+    "queue",
+    "task"
+   ]
+  },
+  {
+   "id": "271-business-strategy",
+   "number": 271,
+   "name": "Business Strategy",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "marketing",
+    "productivity",
+    "strategy"
+   ]
+  },
+  {
+   "id": "272-business-planning",
+   "number": 272,
+   "name": "Business Planning",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "marketing",
+    "planning",
+    "productivity"
+   ]
+  },
+  {
+   "id": "273-business-analysis",
+   "number": 273,
+   "name": "Business Analysis",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "analysis",
+    "business",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "274-market-analysis",
+   "number": 274,
+   "name": "Market Analysis",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "analysis",
+    "business",
+    "market",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "275-competitor-analysis",
+   "number": 275,
+   "name": "Competitor Analysis",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "analysis",
+    "business",
+    "competitor",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "276-customer-research",
+   "number": 276,
+   "name": "Customer Research",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "customer",
+    "marketing",
+    "productivity",
+    "research"
+   ]
+  },
+  {
+   "id": "277-customer-segmentation",
+   "number": 277,
+   "name": "Customer Segmentation",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "customer",
+    "marketing",
+    "productivity",
+    "segmentation"
+   ]
+  },
+  {
+   "id": "278-lead-generation",
+   "number": 278,
+   "name": "Lead Generation",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "generation",
+    "lead",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "279-sales-strategy",
+   "number": 279,
+   "name": "Sales Strategy",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "marketing",
+    "productivity",
+    "sales",
+    "strategy"
+   ]
+  },
+  {
+   "id": "280-sales-automation",
+   "number": 280,
+   "name": "Sales Automation",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "automation",
+    "business",
+    "marketing",
+    "productivity",
+    "sales"
+   ]
+  },
+  {
+   "id": "281-digital-marketing",
+   "number": 281,
+   "name": "Digital Marketing",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "digital",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "282-content-marketing",
+   "number": 282,
+   "name": "Content Marketing",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "content",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "283-social-media-marketing",
+   "number": 283,
+   "name": "Social Media Marketing",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "marketing",
+    "media",
+    "productivity",
+    "social"
+   ]
+  },
+  {
+   "id": "284-email-marketing",
+   "number": 284,
+   "name": "Email Marketing",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "email",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "285-affiliate-marketing",
+   "number": 285,
+   "name": "Affiliate Marketing",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "affiliate",
+    "business",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "286-influencer-marketing",
+   "number": 286,
+   "name": "Influencer Marketing",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "influencer",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "287-search-engine-optimization",
+   "number": 287,
+   "name": "Search Engine Optimization",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "engine",
+    "marketing",
+    "optimization",
+    "productivity",
+    "search"
+   ]
+  },
+  {
+   "id": "288-keyword-research",
+   "number": 288,
+   "name": "Keyword Research",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "keyword",
+    "marketing",
+    "productivity",
+    "research"
+   ]
+  },
+  {
+   "id": "289-backlink-analysis",
+   "number": 289,
+   "name": "Backlink Analysis",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "analysis",
+    "backlink",
+    "business",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "290-advertisement-campaign-planning",
+   "number": 290,
+   "name": "Advertisement Campaign Planning",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "advertisement",
+    "business",
+    "campaign",
+    "marketing",
+    "planning",
+    "productivity"
+   ]
+  },
+  {
+   "id": "291-ad-copy-generation",
+   "number": 291,
+   "name": "Ad Copy Generation",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "ad",
+    "business",
+    "copy",
+    "generation",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "292-ad-creative-generation",
+   "number": 292,
+   "name": "Ad Creative Generation",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "ad",
+    "business",
+    "creative",
+    "generation",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "293-ad-performance-analysis",
+   "number": 293,
+   "name": "Ad Performance Analysis",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "ad",
+    "analysis",
+    "business",
+    "marketing",
+    "performance",
+    "productivity"
+   ]
+  },
+  {
+   "id": "294-conversion-rate-optimization",
+   "number": 294,
+   "name": "Conversion Rate Optimization",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "conversion",
+    "marketing",
+    "optimization",
+    "productivity",
+    "rate"
+   ]
+  },
+  {
+   "id": "295-brand-strategy",
+   "number": 295,
+   "name": "Brand Strategy",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "brand",
+    "business",
+    "marketing",
+    "productivity",
+    "strategy"
+   ]
+  },
+  {
+   "id": "296-e-commerce-management",
+   "number": 296,
+   "name": "E-commerce Management",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "commerce",
+    "e",
+    "management",
+    "marketing",
+    "productivity"
+   ]
+  },
+  {
+   "id": "297-product-listing-creation",
+   "number": 297,
+   "name": "Product Listing Creation",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "creation",
+    "listing",
+    "marketing",
+    "product",
+    "productivity"
+   ]
+  },
+  {
+   "id": "298-sales-forecasting",
+   "number": 298,
+   "name": "Sales Forecasting",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "forecasting",
+    "marketing",
+    "productivity",
+    "sales"
+   ]
+  },
+  {
+   "id": "299-project-management",
+   "number": 299,
+   "name": "Project Management",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "management",
+    "marketing",
+    "productivity",
+    "project"
+   ]
+  },
+  {
+   "id": "300-task-management",
+   "number": 300,
+   "name": "Task Management",
+   "category_number": 10,
+   "category": "Business, Marketing & Productivity",
+   "keywords": [
+    "business",
+    "management",
+    "marketing",
+    "productivity",
+    "task"
+   ]
+  }
+ ]
+}
