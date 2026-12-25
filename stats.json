@@ -2,21 +2,21 @@
  "system": {
   "cpu_model": "AMD EPYC 9D25 126-Core Processor",
   "cpu_cores": 4,
-  "ram_total_bytes": 8386322432,
-  "ram_available_bytes": 194969600,
+  "ram_total_bytes": 8386318336,
+  "ram_available_bytes": 815976448,
   "gpu": "No dedicated GPU (CPU only)",
   "os": "Linux-7.0.0-58-generic-x86_64-with-glibc2.39",
   "python": "3.12.3",
   "hostname": "htch-runtime"
  },
- "generated_at": "2026-12-25T16:15:19.871469+00:00",
+ "generated_at": "2026-12-25T16:27:55.839819+00:00",
  "total_skills": 300,
  "categories": 10,
  "installed_count": 0,
  "installed_ids": [],
- "repo_bytes": 586603,
+ "repo_bytes": 586685,
  "custom_skills_bytes": 97663,
  "disk_total_bytes": 161042399232,
- "disk_used_bytes": 9607036928,
- "disk_free_bytes": 150486401024
+ "disk_used_bytes": 9606787072,
+ "disk_free_bytes": 150486765568
 }
